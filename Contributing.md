@@ -3,7 +3,7 @@ If you want to improve rocket-science, here are some helpful steps for making co
 ## Create a fork
 
 - Create a fork of SketchLagoon/rocket-science and make any changes there.
-- Open pull request to Sketch/Lagoon/rocket-science with your fork.
+- Open pull request to SketchLagoon/rocket-science with your fork.
 
 ## To checkout a branch from other forks or from SketchLagoon/rocket-science
 
